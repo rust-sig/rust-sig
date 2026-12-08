@@ -1,4 +1,4 @@
-# Rust SIG \- Watercooler Chat Talks \- 2026
+# Rust SIG \- Watercooler Chat Talks \- 2027
 
 Looking for the upcoming schedule for our Watercooler Chat-style talks? You’re in the right spot\! 🦀
 
