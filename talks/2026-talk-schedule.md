@@ -38,7 +38,3 @@ Please see [here](../MEETINGS.md) for more and how to join!
 | High Performance Rust Apps in Automotive (and some agentic stuff!?) | November 10, 2026 | Aaron Hamilton ✅ |  |
 | *No Talk this Week, for US Thanksgiving Holiday* 🦃 | November 24, 2026 |  |  |
 | A Rose by Any Other Name: uProtocol and Service Meshes | December 8, 2026 | Pete LeVasseur / Woven by Toyota ✅ |  |
-| | January 19, 2026 |  |  |
-| | February 2, 2026 |  |  |
-| | February 16, 2026 |  |  |
-| | March 2, 2026 |  |  |
